@@ -1,0 +1,123 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f0f0f;
+color: white;
+}
+
+/* NAV */
+.nav {
+display: flex;
+justify-content: space-between;
+padding: 15px 20px;
+background: #111;
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+.nav a {
+color: white;
+margin-left: 10px;
+text-decoration: none;
+}
+
+/* HERO */
+.hero {
+height: 90vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+background: url('images/hero.jpg') center/cover no-repeat;
+position: relative;
+}
+
+.hero-overlay {
+background: rgba(0,0,0,0.6);
+padding: 40px;
+border-radius: 10px;
+}
+
+.hero h1 {
+font-size: 50px;
+margin: 0;
+}
+
+.sub {
+opacity: 0.8;
+}
+
+.buttons {
+margin-top: 15px;
+display: flex;
+gap: 10px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+button, .call, .whatsapp {
+padding: 10px 15px;
+border-radius: 6px;
+text-decoration: none;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+button {
+background: maroon;
+}
+
+.call {
+background: #1e90ff;
+}
+
+.whatsapp {
+background: #25D366;
+}
+
+/* SECTIONS */
+.section {
+padding: 60px 20px;
+text-align: center;
+}
+
+/* GRID */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 15px;
+max-width: 900px;
+margin: auto;
+}
+
+.card, .img {
+background: #1c1c1c;
+padding: 20px;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+.card:hover, .img:hover {
+transform: translateY(-5px);
+}
+
+/* ANIMATION */
+.hidden {
+opacity: 0;
+transform: translateY(40px);
+transition: 0.8s ease;
+}
+
+.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 20px;
+background: #111;
+}
